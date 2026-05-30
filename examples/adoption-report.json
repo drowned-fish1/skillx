@@ -1,0 +1,33 @@
+{
+  "selected_skill": {
+    "name": "software-copyright-doc-skill",
+    "source": "github:example/software-copyright-doc-skill",
+    "entry_file": "SKILL.md"
+  },
+  "capability_request": {
+    "capability": "software_copyright_document_generation",
+    "input_types": [
+      "source_code",
+      "project_structure"
+    ],
+    "output_types": [
+      "application_document",
+      "technical_description"
+    ]
+  },
+  "match_assessment": {
+    "level": "high",
+    "reason": "该候选 Skill 直接支持根据软件项目生成软著申请材料，预期输出与当前任务一致。"
+  },
+  "risk_assessment": {
+    "level": "low",
+    "risk_points": [
+      "仅包含文档流程和模板",
+      "不要求执行脚本",
+      "不要求安装依赖",
+      "不要求读取敏感文件"
+    ]
+  },
+  "adoption_mode": "temporary_reference",
+  "user_confirmation_required": false
+}

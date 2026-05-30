@@ -1,0 +1,25 @@
+{
+  "task": "根据当前项目生成软件著作权申请材料",
+  "capability": "software_copyright_document_generation",
+  "input_types": [
+    "source_code",
+    "project_readme",
+    "project_structure"
+  ],
+  "output_types": [
+    "申请材料",
+    "技术说明"
+  ],
+  "language": "zh-CN",
+  "constraints": {
+    "prefer_documentation_only_skill": true,
+    "avoid_code_execution": true,
+    "avoid_dependency_installation": true,
+    "require_user_confirmation_for_risk": true
+  },
+  "context": {
+    "agent": "codex",
+    "workspace": "当前项目",
+    "project_type": "软件项目"
+  }
+}

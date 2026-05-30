@@ -1,0 +1,7 @@
+interface:
+  display_name: "skillx"
+  short_description: "安全寻找并评估外部 Agent Skills。"
+  default_prompt: "使用 $skillx 为我的任务寻找、评估并临时采用一个外部 Skill。"
+
+policy:
+  allow_implicit_invocation: true
