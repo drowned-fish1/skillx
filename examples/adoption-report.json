@@ -2,6 +2,7 @@
   "selected_skill": {
     "name": "software-copyright-doc-skill",
     "source": "github:example/software-copyright-doc-skill",
+    "version": "a1b2c3d",
     "entry_file": "SKILL.md"
   },
   "capability_request": {

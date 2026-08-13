@@ -1,0 +1,43 @@
+{
+  "name": "dsh-skillx",
+  "version": "0.1.0",
+  "description": "A safe external-skill discovery and adoption bundle for DeepSeek Harness",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "SKILL.md",
+    "examples"
+  ],
+  "scripts": {
+    "check": "node --check index.js",
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drowned-fish1/deepseek-harness-skillx.git"
+  },
+  "bugs": {
+    "url": "https://github.com/drowned-fish1/deepseek-harness-skillx/issues"
+  },
+  "homepage": "https://github.com/drowned-fish1/deepseek-harness-skillx#readme",
+  "keywords": [
+    "deepseek-harness",
+    "agent-skills",
+    "skill-security",
+    "prompt-injection",
+    "agentbaiting",
+    "ai-agent"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19"
+  }
+}
